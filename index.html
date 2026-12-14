@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d25">
+<title>A Little Universe For You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-star">✦</span> FOR MY FAVOURITE HUMAN</a>
+  <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">♫ <span>Sound off</span></button>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="eyebrow"><span class="tiny-star">✧</span> A SMALL UNIVERSE, MADE WITH LOVE <span class="tiny-star">✧</span></div>
+  <p class="hero-kicker">To the one who makes ordinary days feel golden</p>
+  <h1>Today, the universe<br>celebrates <em id="friendNameHero">YOU</em>.</h1>
+  <p class="hero-copy">I couldn't wrap the stars in a box, so I made you a little place among them.</p>
+  <button class="primary-btn" id="beginBtn">Enter your universe <span>↗</span></button>
+  <div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
+  <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+  <div class="hero-orb">✦</div>
+</section>
+
+<section class="intro section reveal" id="note">
+  <div class="section-label">01 / A NOTE FROM ME</div>
+  <div class="note-card">
+    <div class="note-spark">✧</div>
+    <p class="script">Dear <span id="friendNameNote">you</span>,</p>
+    <h2>Some people just make<br>life <em>more life-like.</em></h2>
+    <p class="body-copy">You are one of those people. This little website is not a grand present, but every bit of it was made thinking of you. Thank you for the laughs, the random conversations, the memories, and for being exactly who you are.</p>
+    <p class="signature">With so much love, <span id="yourNameSign">your person</span> ♡</p>
+  </div>
+</section>
+
+<section class="gallery-section section reveal" id="memories">
+  <div class="section-label">02 / OUR LITTLE MUSEUM</div>
+  <div class="section-heading"><h2>Little moments.<br><em>Big forever.</em></h2><p>Replace these sample cards with your favourite photos and memories.</p></div>
+  <div class="gallery-grid" id="gallery">
+    <button class="photo-card photo-tall" data-photo="photos/memory-1.jpg" data-caption="A moment I'll keep forever">
+      <img src="photos/memory-1.jpg.jpeg" alt="Add your first friendship photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <span class="photo-placeholder">✧<small>ADD PHOTO 01</small></span><span class="photo-caption">A moment I'll keep forever</span>
+    </button>
+    <button class="photo-card" data-photo="photos/memory-2.jpg" data-caption="The laughs that never end">
+      <img src="photos/memory-2.jpg.jpeg" alt="Add your second friendship photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <span class="photo-placeholder">♡<small>ADD PHOTO 02</small></span><span class="photo-caption">The laughs that never end</span>
+    </button>
+    <button class="photo-card" data-photo="photos/memory-3.jpg" data-caption="Our kind of chaos">
+      <img src="photos/memory-3.jpg.jpeg" alt="Add your third friendship photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <span class="photo-placeholder">✦<small>ADD PHOTO 03</small></span><span class="photo-caption">Our kind of chaos</span>
+    </button>
+    <button class="photo-card" data-photo="photos/memory-4.jpg" data-caption="One for the memory books">
+      <img src="photos/memory-4.jpg.jpeg" alt="Add your fourth friendship photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <span class="photo-placeholder">☾<small>ADD PHOTO 04</small></span><span class="photo-caption">One for the memory books</span>
+    </button>
+  </div>
+  <p class="micro-hint">TIP: Add your pictures to the <code>photos</code> folder and name them memory-1.jpg, memory-2.jpg, etc.</p>
+</section>
+
+<section class="wish-section section reveal" id="wish">
+  <div class="section-label">03 / MAKE A WISH</div>
+  <div class="wish-panel">
+    <div class="wish-moon">☾</div>
+    <p class="eyebrow">A MOMENT JUST FOR YOU</p>
+    <h2>Close your eyes.<br><em>Wish without limits.</em></h2>
+    <p>Tap the stars, make a wish, and let the universe keep it safe.</p>
+    <button class="primary-btn" id="wishBtn">Make a wish ✧</button>
+    <div id="wishMessage" class="wish-message" aria-live="polite"></div>
+    <div class="wish-stars" aria-hidden="true">✦　·　✧　　✦　·　✧</div>
+  </div>
+</section>
+
+<section class="final-section section reveal" id="final">
+  <div class="section-label">04 / ONE LAST THING</div>
+  <div class="gift-wrap">
+    <div class="gift-glow"></div>
+    <div class="gift-icon" id="giftIcon">🎁</div>
+    <h2>There's one more<br><em>little thing.</em></h2>
+    <p>Some gifts aren't things you can hold. They're words you can come back to.</p>
+    <button class="primary-btn" id="giftBtn">Open your final surprise <span>✧</span></button>
+    <div class="final-letter" id="finalLetter">
+      <div class="letter-top">✦ A LITTLE PROMISE ✦</div>
+      <h3>Whatever this year brings…</h3>
+      <p>I hope you never forget how loved, valued, and wonderful you are. I hope you get a thousand reasons to smile, the courage to chase every dream, and people who show up for you the way you deserve.</p>
+      <p>And whenever you need a reminder that someone is cheering for you, come back to this little universe.</p>
+      <div class="letter-sign">Happy Birthday, <span id="friendNameFinal">you</span>. ♡</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>MADE WITH ♡, JUST FOR YOU <span>✦</span> <span id="footerYear"></span></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+  <img id="lightboxImage" src="" alt="Friendship memory">
+  <p id="lightboxCaption"></p>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
